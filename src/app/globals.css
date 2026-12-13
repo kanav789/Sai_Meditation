@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  background-color: #07090f;
+  color: #f4f1ea;
+  overflow-x: hidden;
+}
+
+.cosmic-grid-overlay {
+  background-image:
+    linear-gradient(rgba(232, 201, 122, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(232, 201, 122, 0.03) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #141824 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
