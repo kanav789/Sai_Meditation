@@ -17,8 +17,8 @@ export function Navbar() {
       >
         <Link
           href="#top"
+          title="SAI Meditation Home"
           className="flex items-center gap-3 text-alabaster transition hover:text-gold-300"
-          aria-label="SAI Meditation Home"
         >
           <svg
             viewBox="0 0 48 48"
