@@ -12,28 +12,28 @@ import "./globals.css";
 
 const cinzel = Cinzel({
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
+  weight: ["600", "700"],
   variable: "--font-cinzel",
   display: "swap"
 });
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
+  weight: ["500", "600"],
   variable: "--font-cormorant",
   display: "swap"
 });
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["400", "600", "700"],
   variable: "--font-jakarta",
   display: "swap"
 });
 
 const jetbrains = JetBrains_Mono({
   subsets: ["latin"],
-  weight: ["400", "500"],
+  weight: ["400"],
   variable: "--font-jetbrains",
   display: "swap"
 });
@@ -66,9 +66,9 @@ export default function RootLayout({
           aria-hidden="true"
           className="no-print pointer-events-none fixed inset-0 -z-10 overflow-hidden"
         >
-          <div className="absolute -right-28 -top-40 h-[520px] w-[520px] rounded-full bg-gold-400/15 blur-[120px]" />
-          <div className="absolute -left-40 top-[42%] h-[460px] w-[460px] rounded-full bg-jade-500/10 blur-[120px]" />
-          <div className="absolute -bottom-44 right-[12%] h-[480px] w-[480px] rounded-full bg-ember-500/10 blur-[120px]" />
+          <div className="absolute -right-28 -top-40 h-[560px] w-[560px] rounded-full bg-[radial-gradient(circle,rgba(232,201,122,0.16)_0%,transparent_70%)]" />
+          <div className="absolute -left-40 top-[42%] h-[500px] w-[500px] rounded-full bg-[radial-gradient(circle,rgba(63,168,144,0.11)_0%,transparent_70%)]" />
+          <div className="absolute -bottom-44 right-[12%] h-[520px] w-[520px] rounded-full bg-[radial-gradient(circle,rgba(217,119,66,0.11)_0%,transparent_70%)]" />
           <div className="cosmic-grid-overlay absolute inset-0" />
         </div>
         <ScanModalProvider>{children}</ScanModalProvider>

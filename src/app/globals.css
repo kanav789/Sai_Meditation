@@ -21,6 +21,11 @@ body {
   mask-image: radial-gradient(ellipse at center, black 35%, transparent 80%);
 }
 
+main > section:nth-of-type(n + 3) {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 700px;
+}
+
 @media print {
   body {
     background: #ffffff !important;

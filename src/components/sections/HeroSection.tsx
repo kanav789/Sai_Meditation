@@ -1,7 +1,6 @@
 import { ArrowRight, Sparkles } from "lucide-react";
 import Image from "next/image";
 import React from "react";
-import { RevealMotion } from "@/components/ui/RevealMotion";
 import { ScanTriggerButton } from "@/components/ui/ScanTriggerButton";
 import { SacredMandalaSvg } from "@/components/visualizations/SacredMandalaSvg";
 import { SITE_META } from "@/data/landing-content";
@@ -70,7 +69,7 @@ export function HeroSection() {
           </div>
         </div>
 
-        <RevealMotion className="relative">
+        <div className="relative">
           <div className="relative overflow-hidden rounded-3xl border border-gold-400/30 bg-obsidian-900/90 p-5 shadow-card shadow-glow">
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-gold-400/15">
               <Image
@@ -103,7 +102,7 @@ export function HeroSection() {
               </p>
             </div>
           </div>
-        </RevealMotion>
+        </div>
       </div>
     </section>
   );
